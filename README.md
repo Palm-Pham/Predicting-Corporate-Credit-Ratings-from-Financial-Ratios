@@ -1,4 +1,5 @@
 # intern_project
+not FORECASTING
 đồ án tốt nghiệp + thực tập
 intern_project
 
