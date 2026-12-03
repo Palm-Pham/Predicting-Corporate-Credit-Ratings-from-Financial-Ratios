@@ -1,7 +1,5 @@
 # intern_project
-not FORECASTING
-đồ án tốt nghiệp + thực tập
-intern_project
+
 
 ## all source code in `project_cleaned.ipynb` 
 * file `project_cleaned.ipynb` hoàn thiện project, bao gồm EDA, trainning model ML và evaluate, result.
